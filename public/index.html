@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Realtime Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Realtime Dashboard</h1>
+    <p class="subtitle">Live metrics & alerting demo</p>
+  </header>
+  <main>
+    <section class="charts">
+      <canvas id="cpuChart"></canvas>
+      <canvas id="memoryChart"></canvas>
+      <canvas id="requestsChart"></canvas>
+      <canvas id="errorsChart"></canvas>
+    </section>
+
+    <aside class="controls">
+      <h2>Create Alert</h2>
+      <form id="alertForm">
+        <label>Name<input name="name" required /></label>
+        <label>Metric
+          <select name="metric">
+            <option value="cpu">cpu</option>
+            <option value="memory">memory</option>
+            <option value="requests_per_min">requests_per_min</option>
+            <option value="error_rate">error_rate</option>
+          </select>
+        </label>
+        <label>Comparator
+          <select name="comparator">
+            <option value=">">&gt;</option>
+            <option value=">=">&gt;=</option>
+            <option value="<">&lt;</option>
+            <option value="<=">&lt;=</option>
+            <option value="==">==</option>
+          </select>
+        </label>
+        <label>Threshold<input type="number" step="any" name="threshold" required /></label>
+        <label>Webhook URL<input name="webhook" placeholder="https://example.com/webhook (optional)" /></label>
+        <label>Cooldown (s)<input type="number" name="cooldownSeconds" value="60" /></label>
+        <button type="submit">Create Alert</button>
+      </form>
+
+      <h2>Alert Feed</h2>
+      <div id="alertFeed" class="feed"></div>
+
+      <h2>Active Alerts</h2>
+      <div id="alertsList"></div>
+    </aside>
+  </main>
+  <footer>
+    <small>Tip: open multiple windows to simulate multiple operators.</small>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

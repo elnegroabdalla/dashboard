@@ -1,0 +1,1 @@
+Simple smoke test: run `npm run smoke` after starting the server. It connects to the WS and prints one metrics payload.

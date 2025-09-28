@@ -1,0 +1,17 @@
+* { box-sizing: border-box; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+body { margin: 0; background: #0f1724; color: #e6eef8; }
+header { padding: 16px 24px; border-bottom: 1px solid rgba(255,255,255,0.03); display:flex; align-items:center; gap:16px }
+h1 { margin: 0; font-size: 20px; }
+.subtitle { margin:0; color:#9fb0cc }
+main { display: grid; grid-template-columns: 1fr 320px; gap: 16px; padding: 18px; }
+.charts { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px }
+canvas { background: #071022; border-radius: 8px; padding: 8px }
+.controls { background:#071022; padding:12px; border-radius:8px }
+.controls h2 { margin-top: 0 }
+label { display:block; margin-bottom:8px }
+input, select, button { width:100%; padding:8px; margin-top:4px; border-radius:6px; border:1px solid rgba(255,255,255,0.06); background:transparent; color:inherit }
+button { background: linear-gradient(180deg,#2563eb,#1e40af); color:white; cursor:pointer }
+.feed { max-height:300px; overflow:auto; border:1px solid rgba(255,255,255,0.03); padding:8px; border-radius:6px }
+.alert-item { border-bottom:1px dashed rgba(255,255,255,0.03); padding:6px; font-size:13px }
+#alertsList { margin-top:8px }
+footer { padding:12px 18px; color:#89a0bf }

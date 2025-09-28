@@ -1,0 +1,22 @@
+{
+  "name": "realtime-dashboard",
+  "version": "1.0.0",
+  "description": "Realtime dashboard with WebSocket-driven visualizations and alerting",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "smoke": "node test/smoke.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "node-fetch": "^2.6.7",
+    "uuid": "^8.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
